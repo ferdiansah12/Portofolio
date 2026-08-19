@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Profesional | Web Developer & IT Support</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#2563eb', // Blue-600
+                        secondary: '#1e40af', // Blue-800
+                        dark: '#0f172a', // Slate-900
+                        light: '#f8fafc', // Slate-50
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body
+    class="bg-light text-dark font-sans antialiased selection:bg-primary selection:text-white flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-effect transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold text-primary tracking-tighter">Portofolio<span
+                            class="text-dark">.</span></a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#beranda"
+                        class="text-gray-700 hover:text-primary transition px-3 py-2 rounded-md font-medium text-sm">Beranda</a>
+                    <a href="#tentang"
+                        class="text-gray-700 hover:text-primary transition px-3 py-2 rounded-md font-medium text-sm">Tentang</a>
+                    <a href="#keahlian"
+                        class="text-gray-700 hover:text-primary transition px-3 py-2 rounded-md font-medium text-sm">Keahlian</a>
+                    <a href="#pengalaman"
+                        class="text-gray-700 hover:text-primary transition px-3 py-2 rounded-md font-medium text-sm">Pengalaman</a>
+                    <a href="#kontak"
+                        class="text-gray-700 hover:text-primary transition px-3 py-2 rounded-md font-medium text-sm">Kontak</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-primary focus:outline-none p-2">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg absolute w-full">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#beranda"
+                    class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Beranda</a>
+                <a href="#tentang"
+                    class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Tentang</a>
+                <a href="#keahlian"
+                    class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Keahlian</a>
+                <a href="#pengalaman"
+                    class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Pengalaman</a>
+                <a href="#kontak"
+                    class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+
+        <!-- Hero Section -->
+        <section id="beranda"
+            class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex items-center min-h-screen">
+            <!-- Background Decoration -->
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-primary/10 blur-3xl z-0"></div>
+            <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-blue-400/10 blur-3xl z-0">
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+                    <!-- Text Content -->
+                    <div class="text-center lg:text-left fade-in">
+                        <span class="text-primary font-semibold tracking-wider uppercase text-sm mb-4 block">Halo,
+                            Selamat Datang</span>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-dark">
+                            Saya <span class="text-primary relative inline-block">
+                                Ferdiansah
+                                <!-- Underline decoration -->
+                                <svg class="absolute w-full h-3 -bottom-1 left-0 text-blue-200 -z-10"
+                                    viewBox="0 0 100 10" preserveAspectRatio="none">
+                                    <path d="M0 5 Q 50 10 100 5" stroke="currentColor" stroke-width="3"
+                                        fill="transparent" />
+                                </svg>
+                            </span><br>
+                            <span class="text-3xl sm:text-4xl text-gray-600 mt-2 block">Web Developer (Basic), IT
+                                Support & Admin</span>
+                        </h1>
+                        <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto lg:mx-0">
+                            Menggabungkan keahlian pengembangan perangkat lunak dengan pemahaman mendalam tentang
+                            infrastruktur IT untuk menciptakan solusi digital yang efisien dan andal.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                            <a href="#kontak"
+                                class="px-8 py-3 bg-primary text-white font-medium rounded-full hover:bg-secondary transition shadow-lg hover:shadow-xl transform hover:-translate-y-1 text-center">
+                                Hubungi Saya
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Image/Illustration -->
+                    <div class="relative block mt-8 lg:mt-0 fade-in">
+                        <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 mx-auto aspect-square">
+                            <!-- Circular Outer Border Ring -->
+                            <div
+                                class="w-full h-full rounded-full p-2.5 bg-white shadow-2xl border-4 border-primary/30 ring-4 ring-blue-100 flex items-center justify-center">
+                                <!-- Profile Image Container -->
+                                <div
+                                    class="w-full h-full rounded-full overflow-hidden border-4 border-primary shadow-inner">
+                                    <img src="profile.jpg" alt="Foto Profil Ferdiansah"
+                                        class="w-full h-full object-cover rounded-full">
+                                </div>
+                            </div>
+
+                            <!-- Floating Badges -->
+                            <div class="absolute top-2 -left-6 bg-white p-3 rounded-xl shadow-lg flex items-center gap-3 animate-bounce-slow z-10"
+                                style="animation-delay: 0.5s;">
+                                <div class="bg-blue-100 p-2 rounded-lg text-primary"><i class="fas fa-code"></i></div>
+                                <div>
+                                    <p class="text-xs text-gray-500 font-medium">Keahlian</p>
+                                    <p class="font-bold text-sm">Web Dev</p>
+                                </div>
+                            </div>
+                            <div class="absolute top-1/2 -right-8 transform -translate-y-1/2 bg-white p-3 rounded-xl shadow-lg flex items-center gap-3 animate-bounce-slow z-10"
+                                style="animation-delay: 0.8s;">
+                                <div class="bg-green-100 p-2 rounded-lg text-green-600"><i class="fas fa-server"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 font-medium">Keahlian</p>
+                                    <p class="font-bold text-sm">IT Support</p>
+                                </div>
+                            </div>
+                            <div class="absolute bottom-2 -left-6 bg-white p-3 rounded-xl shadow-lg flex items-center gap-3 animate-bounce-slow z-10"
+                                style="animation-delay: 1.2s;">
+                                <div class="bg-purple-100 p-2 rounded-lg text-purple-600"><i
+                                        class="fas fa-user-gear"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 font-medium">Keahlian</p>
+                                    <p class="font-bold text-sm">Admin</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div
+                class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce-slow text-gray-400">
+                <span class="text-xs font-medium mb-2">Scroll ke bawah</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Tentang Saya Section -->
+        <section id="tentang" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-3xl font-bold text-dark mb-4">Tentang Saya</h2>
+                    <div class="w-16 h-1 bg-primary mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center fade-in">
+                    <!-- Ruang Kerja / Foto Profil Section -->
+                    <div
+                        class="rounded-2xl overflow-hidden shadow-lg group relative border border-gray-100 bg-slate-50 flex items-center justify-center">
+                        <img src="ruang_kerja.jpg" alt="Foto Ferdiansah - Ruang Kerja"
+                            class="w-full h-auto max-h-[600px] object-cover object-center transition duration-500 group-hover:scale-105">
+                        <div
+                            class="absolute inset-0 bg-primary mix-blend-multiply opacity-5 group-hover:opacity-0 transition duration-500 pointer-events-none">
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-4 text-dark">Ringkasan Profesional</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            Fresh Graduate Teknik Informatika dengan pengalaman sebagai <strong>IT Support</strong>
+                            melalui pekerjaan dan
+                            program magang. Memiliki pemahaman dalam troubleshooting hardware dan software, instalasi
+                            dan konfigurasi Windows, maintenance perangkat komputer dan printer, serta memberikan
+                            dukungan teknis kepada pengguna. Terbiasa mempelajari hal baru, memiliki kemampuan problem
+                            solving, dan mampu bekerja secara mandiri maupun dalam tim. Siap mengembangkan kemampuan
+                            sebagai <strong>IT Support</strong>.
+                        </p>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            <strong>Web Developer</strong>, saya mempelajari basic seperti html, css, dan javascript.
+                            Sementara sebagai <strong>IT Support</strong>, saya
+                            terbiasa untuk memecahkan masalah teknis (troubleshooting), saya juga mempelajari jaringan
+                            pada
+                            saat saya SMK. dan saya juga menguasai Ms Office sebelumnya bekerja di bagian
+                            <strong>Admin</strong>.
+                        </p>
+
+                        <div class="bg-gray-50 p-6 rounded-xl border border-gray-100">
+                            <h4 class="font-semibold text-dark mb-3"><i
+                                    class="fas fa-bullseye text-primary mr-2"></i>Tujuan Karier</h4>
+                            <p class="text-sm text-gray-600">
+                                memanfaatkan kombinasi keterampilan pengembangan perangkat lunak dan dukungan
+                                operasional IT untuk
+                                berkontribusi pada efisiensi dan inovasi perusahaan.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Keahlian Section -->
+        <section id="keahlian" class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-3xl font-bold text-dark mb-4">Keahlian & Kemampuan</h2>
+                    <div class="w-16 h-1 bg-primary mx-auto rounded-full mb-6"></div>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Kombinasi keterampilan teknis dalam pengembangan
+                        perangkat lunak, manajemen infrastruktur IT dan Admin.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Web Development Skills -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 fade-in">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div
+                                class="w-12 h-12 bg-blue-100 text-primary rounded-xl flex items-center justify-center text-2xl">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark">Web Development</h3>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- Skill 1 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">HTML / CSS</span>
+                                    <span class="text-sm font-medium text-gray-500">70%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 2 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">JavaScript</span>
+                                    <span class="text-sm font-medium text-gray-500">40%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 40%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 3 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Node.js</span>
+                                    <span class="text-sm font-medium text-gray-500">20%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 20%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 4 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Database (MySQL)</span>
+                                    <span class="text-sm font-medium text-gray-500">40%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 40%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- IT Support Skills -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 fade-in">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div
+                                class="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-2xl">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark">IT Support</h3>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- Skill 1 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Hardware & OS Troubleshooting</span>
+                                    <span class="text-sm font-medium text-gray-500">90%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-green-500 h-2 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 2 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Jaringan Dasar (LAN, WLAN,
+                                        TCP/IP)</span>
+                                    <span class="text-sm font-medium text-gray-500">50%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-green-500 h-2 rounded-full" style="width: 50%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 3
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Server Administration
+                                        (Linux/Windows)</span>
+                                    <span class="text-sm font-medium text-gray-500">70%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-green-500 h-2 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div> -->
+                            <!-- Skill 4 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Helpdesk</span>
+                                    <span class="text-sm font-medium text-gray-500">70%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-green-500 h-2 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Admin & Administrasi Skills -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 fade-in">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div
+                                class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-2xl">
+                                <i class="fas fa-folder-open"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark">Administrasi & Office</h3>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- Skill 1 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Microsoft Office (Word, Excel,
+                                        PPT)</span>
+                                    <span class="text-sm font-medium text-gray-500">90%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-purple-600 h-2 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 2 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Pengelolaan Dokumen</span>
+                                    <span class="text-sm font-medium text-gray-500">80%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-purple-600 h-2 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 3 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Data Entry</span>
+                                    <span class="text-sm font-medium text-gray-500">90%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-purple-600 h-2 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 4 -->
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-gray-700">Dukungan Operasional & Admin</span>
+                                    <span class="text-sm font-medium text-gray-500">85%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-purple-600 h-2 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills Tags -->
+                <div class="mt-12 text-center fade-in">
+                    <p class="text-sm text-gray-500 uppercase tracking-wider font-semibold mb-4">Keterampilan Lainnya
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span
+                            class="px-4 py-2 bg-white border border-gray-200 rounded-full text-sm text-gray-700">Problem
+                            Solving</span>
+                        <span
+                            class="px-4 py-2 bg-white border border-gray-200 rounded-full text-sm text-gray-700">Komunikasi
+                            Efektif</span>
+                        <span class="px-4 py-2 bg-white border border-gray-200 rounded-full text-sm text-gray-700">Kerja
+                            Tim</span>
+                        <span
+                            class="px-4 py-2 bg-white border border-gray-200 rounded-full text-sm text-gray-700">Manajemen
+                            Waktu</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pengalaman Kerja Section -->
+        <section id="pengalaman" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-3xl font-bold text-dark mb-4">Pengalaman Kerja</h2>
+                    <div class="w-16 h-1 bg-primary mx-auto rounded-full"></div>
+                </div>
+
+                <div class="max-w-3xl mx-auto">
+
+                    <!-- Pengalaman Kerja (Timeline) -->
+                    <div class="fade-in">
+                        <div class="relative border-l-2 border-gray-200 ml-4 space-y-8 pb-4">
+                            <!-- Exp 1 -->
+                            <div class="relative pl-8">
+                                <div
+                                    class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] top-1 border-4 border-white">
+                                </div>
+                                <div
+                                    class="bg-gray-50 p-5 rounded-xl border border-gray-100 hover:shadow-md transition">
+                                    <span class="text-xs font-semibold text-primary mb-1 block">Juni 2019 – Januari
+                                        2020</span>
+                                    <h4 class="font-bold text-lg text-dark">IT Support</h4>
+                                    <p class="text-sm font-semibold text-gray-700 mb-3">PT Visionet Data International
+                                    </p>
+                                    <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+                                        <li>Pengecekan EDC setiap toko yang menggunakan EDC.</li>
+                                        <li>Melakukan troubleshooting dan maintenance mesin EDC.</li>
+                                        <li>Memastikan konektivitas dan fungsi perangkat berjalan normal.</li>
+                                        <li>Melakukan pembaruan software untuk mendukung keamanan transaksi.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Exp 2 -->
+                            <div class="relative pl-8">
+                                <div
+                                    class="absolute w-4 h-4 bg-gray-300 rounded-full -left-[9px] top-1 border-4 border-white">
+                                </div>
+                                <div
+                                    class="bg-gray-50 p-5 rounded-xl border border-gray-100 hover:shadow-md transition">
+                                    <span class="text-xs font-semibold text-gray-500 mb-1 block">April 2018 – Juni
+                                        2018</span>
+                                    <h4 class="font-bold text-lg text-dark">IT Support ( Magang )</h4>
+                                    <p class="text-sm font-semibold text-gray-700 mb-3">PT Pranala Global Mandiri</p>
+                                    <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+                                        <li>Instalasi Windows, printer, monitor, dan mesin antrian.</li>
+                                        <li>Pemeriksaan dan perbaikan hardware komputer.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Exp 3 -->
+                            <div class="relative pl-8">
+                                <div
+                                    class="absolute w-4 h-4 bg-gray-300 rounded-full -left-[9px] top-1 border-4 border-white">
+                                </div>
+                                <div
+                                    class="bg-gray-50 p-5 rounded-xl border border-gray-100 hover:shadow-md transition">
+                                    <span class="text-xs font-semibold text-gray-500 mb-1 block">Juli 2024 – Mei
+                                        2025</span>
+                                    <h4 class="font-bold text-lg text-dark">Web Developer ( Magang )</h4>
+                                    <p class="text-sm font-semibold text-gray-700 mb-3">RSU Kota Tangerang Selatan</p>
+                                    <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+                                        <li>Mengembangkan aplikasi web menggunakan HTML, CSS, JavaScript, dan MySQL.
+                                        </li>
+                                        <li>Melakukan pengujian dan perbaikan aplikasi.</li>
+                                        <li>Berdiskusi dengan tim medis untuk mengumpulkan kebutuhan sistem dan
+                                            mengembangkan fitur sesuai kebutuhan pengguna.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Exp 4 -->
+                            <div class="relative pl-8">
+                                <div
+                                    class="absolute w-4 h-4 bg-gray-300 rounded-full -left-[9px] top-1 border-4 border-white">
+                                </div>
+                                <div
+                                    class="bg-gray-50 p-5 rounded-xl border border-gray-100 hover:shadow-md transition">
+                                    <span class="text-xs font-semibold text-gray-500 mb-1 block">Desember 2025 – April
+                                        2026</span>
+                                    <h4 class="font-bold text-lg text-dark">Staff Admin</h4>
+                                    <p class="text-sm font-semibold text-gray-700 mb-3">PT Cabe Raya Nusantara Express
+                                    </p>
+                                    <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+                                        <li>Mengelola dan memperbarui data operasional pada sistem.</li>
+                                        <li>Memastikan akurasi data dengan tingkat kesalahan di bawah 1%.</li>
+                                        <li>Mendukung kelancaran operasional melalui pengelolaan data.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak Section -->
+        <section id="kontak" class="py-20 bg-dark text-white relative overflow-hidden">
+            <!-- Background Decoration -->
+            <div
+                class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full mix-blend-multiply filter blur-3xl opacity-20 -translate-y-1/2 translate-x-1/2">
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-3xl font-bold mb-4">Kontak Saya</h2>
+                    <div class="w-16 h-1 bg-primary mx-auto rounded-full mb-4"></div>
+                    <p class="text-gray-400 max-w-2xl mx-auto"></p>
+                </div>
+
+                <div class="flex justify-center">
+                    <!-- Contact Info (Centered) -->
+                    <div
+                        class="w-full max-w-2xl bg-white/5 p-8 sm:p-10 rounded-2xl border border-white/10 backdrop-blur-sm space-y-8 fade-in shadow-2xl">
+                        <div class="flex items-center gap-6">
+                            <div
+                                class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center shrink-0 hover:bg-primary transition duration-300">
+                                <i
+                                    class="fas fa-envelope text-primary hover:text-white transition duration-300 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium mb-1">Email</h4>
+                                <a href="https://mail.google.com/mail/u/0/#inbox?compose=new"
+                                    class="text-gray-400 hover:text-white transition text-base block">ferdiiansahh@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-6">
+                            <div
+                                class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center shrink-0 hover:bg-primary transition duration-300">
+                                <i
+                                    class="fas fa-phone-alt text-primary hover:text-white transition duration-300 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium mb-1">Telepon / WhatsApp</h4>
+                                <a href="https://wa.me/6283826141854"
+                                    class="text-gray-400 hover:text-white transition text-base block">+62 838
+                                    2614
+                                    1854</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-6">
+                            <div
+                                class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center shrink-0 hover:bg-primary transition duration-300">
+                                <i
+                                    class="fas fa-map-marker-alt text-primary hover:text-white transition duration-300 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium mb-1">Lokasi</h4>
+                                <p class="text-gray-400 text-base">Tangerang Selatan, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 border-t border-gray-800">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+            <p class="text-sm">
+                &copy; <span id="currentYear"></span> Ferdiansah. All rights reserved.
+            </p>
+            <p class="text-sm text-gray-500">
+                Portofolio Ferdiansah
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactivity -->
+    <script src="script.js"></script>
+</body>
+
+</html>
